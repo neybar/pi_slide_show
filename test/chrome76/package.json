@@ -5,6 +5,6 @@
   "description": "Runtime smoke suite: runs www/ in a real Chromium 76 (see ../../AGENTS.md, Display browser). Isolated from the main dependency tree; installed into the Docker image only.",
   "type": "module",
   "dependencies": {
-    "puppeteer-core": "1.17.0"
+    "puppeteer-core": "26.0.0"
   }
 }
